@@ -1,78 +1,135 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=00FF9C&center=true&vCenter=true&width=600&lines=akshat+verma;software+engineering+%2B+ml%2Fai;photographer.+runner.+builder." alt="Typing intro" />
+# hey, i'm akshat.
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Developer;Exploring+AI+%26+LLMs;Turning+ideas+into+reality." alt="Typing SVG" />
 
-![CS @ MIT Bengaluru](https://img.shields.io/badge/CSE-MIT%20Bengaluru-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c)
-![Open to internships](https://img.shields.io/badge/open%20to-internships-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c)
-![Profile views](https://komarev.com/ghpvc/?username=akshat-2337&style=flat-square&color=00ff9c&label=views)
+<br>
+
+`developer` · `problem solver` · `curious human`
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akshat-2337)
+![Location](https://img.shields.io/badge/Bengaluru-India-161B22?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=akshat-2337&style=for-the-badge&color=161B22&label=PROFILE+VIEWS)
 
 </div>
 
-<br/>
+---
 
-```bash
-$ whoami
-akshat — second-year CSE student, building at the line between software and machine learning
+### 01 / About me
 
-$ cat now.txt
-> shipping portfolio projects in SWE + ML/AI
-> leading creatives at RADAR (robotics club)
-> running the Photography Club @ MIT Bengaluru
-> looking for SWE / ML internships
+I'm a Computer Science undergraduate at **MIT Bengaluru**, interested in building software at the intersection of engineering, intelligence and design.
+
+I enjoy solving problems, experimenting with emerging technologies and building products that serve a real purpose.
+
+- Currently exploring **Artificial Intelligence, LLMs & RAG systems**
+- Building applications with modern web technologies
+- Strengthening my foundations in DSA and software engineering
+- Interested in the intersection of technology and creativity
+- Learning by building, experimenting and iterating
+
+> Stay curious. Build things that matter.
+
+---
+
+### 02 / Tech stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css&theme=dark" />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
+
+**Currently Exploring**
+
+![LLMs](https://img.shields.io/badge/LLMs-161B22?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain)
+![RAG](https://img.shields.io/badge/RAG-161B22?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-161B22?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-161B22?style=flat-square)
+
+</div>
+
+---
+
+### 03 / Selected projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**PixelBase**](https://github.com/akshat-2337/PixelBase) | EXIF analytics platform for photographers. | `TypeScript` |
+| [**LabVault**](https://labvault-two.vercel.app) | Centralized platform for accessing academic lab programs. | `HTML` `CSS` `JS` |
+| **LedgerX** | Personal finance management application — in development. | `React` `TypeScript` |
+| [**Stock Analysis Dashboard**](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard) | Comparative analysis and visualization of Tesla and GameStop market data. | `Python` `Pandas` |
+| [**VRM.Clicks**](https://github.com/akshat-2337/vrm.clicks-portfolio) | Photography portfolio combining technology and visual creativity. | `HTML` |
+
+[Explore all repositories ↗](https://github.com/akshat-2337?tab=repositories)
+
+---
+
+### 04 / Current focus
+
+```yaml
+learning:
+  - Artificial Intelligence
+  - Large Language Models
+  - Retrieval-Augmented Generation
+  - Data Structures & Algorithms
+
+building:
+  - AI-powered applications
+  - Full-stack products
+  - Personal projects
+
+interests:
+  - Software Engineering
+  - Intelligent Systems
+  - Photography & Design
+
+philosophy: "Learn by building."
 ```
 
-<br/>
+---
 
-### `~/projects`
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**rag-assistant**](https://github.com/akshat-2337/rag-assistant) | Fully local PDF chat assistant with page-level source citations | `LangChain` `ChromaDB` `Ollama` `HuggingFace` |
-| **Credit Spread Model** | ML model predicting investment-grade credit spread widening | `Python` `scikit-learn` |
-| **TSLA vs GME Dashboard** | Stock analysis dashboard comparing two very different tickers | `Python` `Data Viz` |
-| **PixelBase** | Portfolio project, see repo for details | `Python` |
-
-<br/>
-
-### `~/stack`
+### 05 / GitHub activity
 
 <div align="center">
 
-![Python](https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode&theme=dark)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshat-2337&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" />
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshat-2337&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
 
-![ML & Backend](https://skillicons.dev/icons?i=supabase,linux,bash&theme=dark)
+<br><br>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=akshat-2337&theme=github-dark-blue&hide_border=true&background=0D1117" />
+
+<br><br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshat-2337&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&hide_border=true" />
 
 </div>
 
-<br/>
+---
 
-### `~/off-duty`
+### 06 / Beyond the code
 
-📷 **Photography**: live events and portraits around Bengaluru
-🏃 **Running**: slow miles, steady habit
-🤖 **Robotics**: designing visuals and identity for RADAR
+When I'm not writing code, I'm probably exploring new technologies, working on creative projects or looking for something interesting to build next.
 
-<br/>
-
-### `~/contact`
+Always open to interesting conversations, collaborations and opportunities to learn.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/github-akshat--2337-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](https://github.com/akshat-2337)
-[![LinkedIn](https://img.shields.io/badge/linkedin-connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Mail](https://img.shields.io/badge/mail-say%20hi-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](mailto:YOUR-EMAIL)
+---
 
-</div>
+**Think. Build. Iterate.**
 
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=akshat-2337&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&hide=contribs&hide_title=false" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshat-2337&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" height="150" alt="Top languages" />
-
-<sub>`exit 0`</sub>
+<sub>Always a work in progress.</sub>
 
 </div>
