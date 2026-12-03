@@ -39,11 +39,16 @@ I enjoy solving problems, experimenting with emerging technologies and building 
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css&theme=dark" />
 
 **Frameworks & Libraries**
 
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
+
+**AI & LLM Technologies**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logoColor=white)
 
 **Tools & Platforms**
 
@@ -52,7 +57,6 @@ I enjoy solving problems, experimenting with emerging technologies and building 
 **Currently Exploring**
 
 ![LLMs](https://img.shields.io/badge/LLMs-161B22?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain)
 ![RAG](https://img.shields.io/badge/RAG-161B22?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-161B22?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-161B22?style=flat-square)
@@ -67,7 +71,6 @@ I enjoy solving problems, experimenting with emerging technologies and building 
 | :--- | :--- | :--- |
 | [**PixelBase**](https://github.com/akshat-2337/PixelBase) | EXIF analytics platform for photographers. | `TypeScript` |
 | [**LabVault**](https://labvault-two.vercel.app) | Centralized platform for accessing academic lab programs. | `HTML` `CSS` `JS` |
-| **LedgerX** | Personal finance management application — in development. | `React` `TypeScript` |
 | [**Stock Analysis Dashboard**](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard) | Comparative analysis and visualization of Tesla and GameStop market data. | `Python` `Pandas` |
 | [**VRM.Clicks**](https://github.com/akshat-2337/vrm.clicks-portfolio) | Photography portfolio combining technology and visual creativity. | `HTML` |
 
