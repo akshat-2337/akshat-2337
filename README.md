@@ -1,107 +1,78 @@
-
 <div align="center">
 
-# Akshat Verma
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=00FF9C&center=true&vCenter=true&width=600&lines=akshat+verma;software+engineering+%2B+ml%2Fai;photographer.+runner.+builder." alt="Typing intro" />
 
-**Computer Science Student · Full-Stack Developer · Exploring AI & Data**
+<br/>
 
-[Repositories](https://github.com/akshat-2337?tab=repositories) · [GitHub Profile](https://github.com/akshat-2337)
+![CS @ MIT Bengaluru](https://img.shields.io/badge/CSE-MIT%20Bengaluru-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c)
+![Open to internships](https://img.shields.io/badge/open%20to-internships-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c)
+![Profile views](https://komarev.com/ghpvc/?username=akshat-2337&style=flat-square&color=00ff9c&label=views)
 
 </div>
 
-<p align="center">
-  <em>I turn ideas into functional software, one project at a time.</em>
-</p>
+<br/>
 
-## The short version
+```bash
+$ whoami
+akshat — second-year CSE student, building at the line between software and machine learning
 
-I'm a Computer Science student at Manipal Institute of Technology, Bengaluru, interested in building useful software and understanding how things work under the hood.
+$ cat now.txt
+> shipping portfolio projects in SWE + ML/AI
+> leading creatives at RADAR (robotics club)
+> running the Photography Club @ MIT Bengaluru
+> looking for SWE / ML internships
+```
 
-My interests span full-stack development, machine learning, data analytics, and problem-solving. I enjoy taking projects from an initial idea to something that actually works.
+<br/>
+
+### `~/projects`
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**rag-assistant**](https://github.com/akshat-2337/rag-assistant) | Fully local PDF chat assistant with page-level source citations | `LangChain` `ChromaDB` `Ollama` `HuggingFace` |
+| **Credit Spread Model** | ML model predicting investment-grade credit spread widening | `Python` `scikit-learn` |
+| **TSLA vs GME Dashboard** | Stock analysis dashboard comparing two very different tickers | `Python` `Data Viz` |
+| **PixelBase** | Portfolio project, see repo for details | `Python` |
+
+<br/>
+
+### `~/stack`
 
 <div align="center">
-<table>
-<tr>
-<td align="center" width="33%">
-<strong>01</strong><br/>
-<sub>Full-Stack Development</sub><br/>
-<small>Web applications, interfaces, APIs</small>
-</td>
-<td align="center" width="33%">
-<strong>02</strong><br/>
-<sub>AI & Data</sub><br/>
-<small>Machine learning, analytics, visualization</small>
-</td>
-<td align="center" width="33%">
-<strong>03</strong><br/>
-<sub>Problem Solving</sub><br/>
-<small>Data structures, algorithms, programming</small>
-</td>
-</tr>
-</table>
+
+![Python](https://skillicons.dev/icons?i=py,js,html,css,git,github,vscode&theme=dark)
+
+![ML & Backend](https://skillicons.dev/icons?i=supabase,linux,bash&theme=dark)
+
 </div>
 
-## Featured builds
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### `~/off-duty`
 
-### [TSLA vs GME Analysis](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard)
+📷 **Photography**: live events and portraits around Bengaluru
+🏃 **Running**: slow miles, steady habit
+🤖 **Robotics**: designing visuals and identity for RADAR
 
-<sub>Financial data analysis and visualization.</sub>
+<br/>
 
-<br/><br/>
+### `~/contact`
 
-`Python` `Pandas` `Matplotlib`
+<div align="center">
 
-A data analysis project comparing Tesla and GameStop using historical stock prices, revenue data, and visualizations.
+[![GitHub](https://img.shields.io/badge/github-akshat--2337-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](https://github.com/akshat-2337)
+[![LinkedIn](https://img.shields.io/badge/linkedin-connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](https://www.linkedin.com/in/YOUR-HANDLE)
+[![Mail](https://img.shields.io/badge/mail-say%20hi-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0d1117&color=00ff9c)](mailto:YOUR-EMAIL)
 
-[View repository](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard)
+</div>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### [PixelBase](https://github.com/akshat-2337/PixelBase)
+<div align="center">
 
-<sub>Photography meets data analytics.</sub>
+<img src="https://github-readme-stats.vercel.app/api?username=akshat-2337&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&hide=contribs&hide_title=false" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshat-2337&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" height="150" alt="Top languages" />
 
-<br/><br/>
+<sub>`exit 0`</sub>
 
-`React` `EXIF` `Data Analytics`
-
-A photo analytics platform that extracts and analyzes image metadata to provide meaningful insights into photography habits, camera settings, and shooting patterns.
-
-[View repository](https://github.com/akshat-2337/PixelBase)
-
-</td>
-</tr>
-</table>
-
-## Stack
-
-<p align="center">
-
-<code>Python</code> · <code>C</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>HTML</code> · <code>CSS</code>
-
-<code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Matplotlib</code> · <code>Git</code>
-
-</p>
-
-## Currently
-
-- Studying Computer Science at Manipal Institute of Technology, Bengaluru.
-- Building projects using React, TypeScript, and Python.
-- Exploring machine learning, AI research, and data analytics.
-- Strengthening my foundations in data structures and algorithms.
-- Learning by building, experimenting, and solving real problems.
-
----
-
-<p align="center">
-<em>Build better. Solve harder. Keep learning.</em>
-</p>
-
-<p align="center">
-<a href="https://github.com/akshat-2337?tab=repositories">Explore all repositories →</a>
-</p>
+</div>
