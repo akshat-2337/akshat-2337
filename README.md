@@ -65,18 +65,21 @@ I enjoy solving problems, experimenting with emerging technologies and building 
 
 ---
 
+
 ### 03 / Selected projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**Personal RAG Assistant**](https://github.com/akshat-2337/rag-assistant) | AI-powered document assistant that retrieves relevant information and generates context-aware responses. | `Python` `LangChain` `ChromaDB` |
 | [**PixelBase**](https://github.com/akshat-2337/PixelBase) | EXIF analytics platform for photographers. | `TypeScript` |
-| [**LabVault**](https://labvault-two.vercel.app) | Centralized platform for accessing academic lab programs. | `HTML` `CSS` `JS` |
 | [**Stock Analysis Dashboard**](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard) | Comparative analysis and visualization of Tesla and GameStop market data. | `Python` `Pandas` |
 | [**VRM.Clicks**](https://github.com/akshat-2337/vrm.clicks-portfolio) | Photography portfolio combining technology and visual creativity. | `HTML` |
 
 [Explore all repositories ↗](https://github.com/akshat-2337?tab=repositories)
 
 ---
+
+
 
 ### 04 / Current focus
 
