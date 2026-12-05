@@ -9,10 +9,6 @@
 <a href="#-choose-your-path"><img src="https://img.shields.io/badge/%E2%96%B6%20choose%20your%20path-0A1631?style=for-the-badge" alt="Choose your path"/></a>
 <a href="#-telemetry"><img src="https://img.shields.io/badge/%E2%96%B6%20telemetry-0A1631?style=for-the-badge" alt="Telemetry"/></a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=akshat-2337&label=YOU%20ARE%20VISITOR%20NO.&color=F8FAFC&style=for-the-badge&abbreviated=false" alt="Visitor counter"/>
-
 </div>
 
 <br/>
