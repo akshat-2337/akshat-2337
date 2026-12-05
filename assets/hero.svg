@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-label="Akshat Verma: curious CS student who loves building things">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D1FF05"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#D1FF05" stroke-opacity=".07"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D1FF05" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D1FF05" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#D1FF05" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#D1FF05" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#D1FF05" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="win"><rect x="2" y="2" width="956" height="376" rx="18"/></clipPath>
+    <clipPath id="c1"><rect x="60" y="68" height="24" width="0"><animate attributeName="width" from="0" to="70" begin="0.4s" dur="0.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="60" y="128" height="24" width="0"><animate attributeName="width" from="0" to="130" begin="1.8s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="60" y="188" height="24" width="0"><animate attributeName="width" from="0" to="170" begin="3.4s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="60" y="248" height="24" width="0"><animate attributeName="width" from="0" to="130" begin="5.1s" dur="0.7s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    .m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;font-size:14px}
+    .s{font-family:'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif}
+    .p{fill:#D1FF05;font-weight:700}
+    .c{fill:#E2E8F0}
+    .blink{animation:b 1s steps(1) infinite}
+    @keyframes b{50%{opacity:0}}
+    .pulse{animation:pl 1.8s ease-in-out infinite}
+    @keyframes pl{0%,100%{opacity:1}50%{opacity:.2}}
+  </style>
+
+  <g clip-path="url(#win)">
+    <rect width="960" height="380" fill="#0A1631"/>
+    <rect width="960" height="380" fill="url(#grid)"/>
+    <rect x="0" y="-120" width="960" height="120" fill="url(#scan)">
+      <animate attributeName="y" from="-120" to="380" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- title bar -->
+    <rect width="960" height="40" fill="#0D1C3D"/>
+    <line x1="0" y1="40" x2="960" y2="40" stroke="#1F3466"/>
+    <circle cx="24" cy="20" r="6" fill="#F8FAFC"/>
+    <circle cx="44" cy="20" r="6" fill="#D1FF05"/>
+    <circle cx="64" cy="20" r="6" fill="#2A3F73"/>
+    <text x="480" y="25" text-anchor="middle" class="m" style="font-size:13px" fill="#64748B">akshat@github: ~/profile</text>
+    <circle cx="872" cy="20" r="4" fill="#D1FF05" class="pulse"/>
+    <text x="884" y="24.5" class="m" style="font-size:11px;letter-spacing:2px" fill="#D1FF05">ONLINE</text>
+
+    <!-- terminal session -->
+    <text x="32" y="86" class="m p">~ ❯</text>
+    <text x="62" y="86" class="m c" clip-path="url(#c1)">whoami</text>
+
+    <text x="32" y="116" class="m" opacity="0">
+      <tspan fill="#F1F5F9" font-weight="700">Akshat Verma</tspan><tspan fill="#94A3B8"> · CS student · curious mind · builds things for fun</tspan>
+      <animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.3s" fill="freeze"/>
+    </text>
+
+    <text x="32" y="146" class="m p" opacity="0">~ ❯<animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.1s" fill="freeze"/></text>
+    <text x="62" y="146" class="m c" clip-path="url(#c3)">ls ~/projects</text>
+
+    <text x="32" y="176" class="m" opacity="0">
+      <tspan fill="#F8FAFC">ledgerx/</tspan><tspan fill="#D1FF05">&#160; pixelbase/</tspan><tspan fill="#F8FAFC">&#160; rag-assistant/</tspan><tspan fill="#D1FF05">&#160; tsla-vs-gme/</tspan><tspan fill="#F8FAFC">&#160; vrm-clicks/</tspan>
+      <animate attributeName="opacity" from="0" to="1" begin="2.9s" dur="0.3s" fill="freeze"/>
+    </text>
+
+    <text x="32" y="206" class="m p" opacity="0">~ ❯<animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.1s" fill="freeze"/></text>
+    <text x="62" y="206" class="m c" clip-path="url(#c5)">cat philosophy.txt</text>
+
+    <text x="32" y="236" class="m" fill="#EEFFA8" font-style="italic" opacity="0">"stay curious. if it works, find out how. then build one."<animate attributeName="opacity" from="0" to="1" begin="4.6s" dur="0.3s" fill="freeze"/></text>
+
+    <text x="32" y="266" class="m p" opacity="0">~ ❯<animate attributeName="opacity" from="0" to="1" begin="4.9s" dur="0.1s" fill="freeze"/></text>
+    <text x="62" y="266" class="m c" clip-path="url(#c7)">./ship --next</text>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="6.0s" dur="0.2s" fill="freeze"/>
+      <rect x="32" y="284" width="200" height="12" rx="6" fill="#10214A" stroke="#1F3466"/>
+      <rect x="32" y="284" width="0" height="12" rx="6" fill="url(#tg)">
+        <animate attributeName="width" values="0;140;140;150;140" keyTimes="0;0.4;0.6;0.8;1" begin="6.0s" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="246" y="295" class="m" fill="#94A3B8">building something new...</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="6.6s" dur="0.1s" fill="freeze"/>
+      <text x="32" y="330" class="m p">~ ❯</text>
+      <rect x="64" y="317" width="9" height="17" fill="#F8FAFC" class="blink"/>
+    </g>
+
+    <!-- monogram HUD -->
+    <circle cx="790" cy="210" r="170" fill="url(#halo)"/>
+    <g>
+      <circle cx="790" cy="210" r="128" fill="none" stroke="#D1FF05" stroke-opacity=".55" stroke-dasharray="2 8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 790 210" to="360 790 210" dur="40s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="790" cy="210" r="144" fill="none" stroke="url(#tg)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 795"/>
+      <circle cx="934" cy="210" r="4.5" fill="#F8FAFC"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 790 210" to="0 790 210" dur="10s" repeatCount="indefinite"/>
+    </g>
+    <text x="790" y="250" text-anchor="middle" class="s" font-size="118" font-weight="800" fill="none" stroke="url(#tg)" stroke-width="2" stroke-dasharray="620" stroke-dashoffset="620">AV<animate attributeName="stroke-dashoffset" from="620" to="0" dur="2.6s" fill="freeze"/></text>
+    <text x="790" y="250" text-anchor="middle" class="s" font-size="118" font-weight="800" fill="url(#tg)" opacity="0">AV<animate attributeName="opacity" from="0" to="1" begin="2.2s" dur="1.2s" fill="freeze"/></text>
+    <text x="790" y="282" text-anchor="middle" class="m" style="font-size:10px;letter-spacing:3px" fill="#F8FAFC" opacity="0">FRONTEND · DATA · AI<animate attributeName="opacity" from="0" to="1" begin="3s" dur="0.6s" fill="freeze"/></text>
+  </g>
+  <rect x="1" y="1" width="958" height="378" rx="18" fill="none" stroke="url(#tg)" stroke-width="1.5"/>
+</svg>
