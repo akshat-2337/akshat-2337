@@ -1,33 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="PixelBase">
-  <defs>
-    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D1FF05"/><stop offset="1" stop-color="#F8FAFC"/></linearGradient>
-    <radialGradient id="g" cx="0.88" cy="0.4" r="0.55"><stop offset="0" stop-color="#D1FF05" stop-opacity=".16"/><stop offset="1" stop-color="#D1FF05" stop-opacity="0"/></radialGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" role="img" aria-label="PixelBase">
   <style>
     .m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace}
     .s{font-family:'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif}
-    .pulse{animation:p 1.6s ease-in-out infinite}
-    @keyframes p{0%,100%{opacity:1}50%{opacity:.2}}
   </style>
-  <rect x="1" y="1" width="438" height="218" rx="16" fill="#0A1631"/>
-  <rect x="1" y="1" width="438" height="218" rx="16" fill="url(#g)"/>
-  <rect x="1" y="1" width="438" height="218" rx="16" fill="none" stroke="url(#b)" stroke-width="1.5"/>
-  <text x="24" y="38" class="m" font-size="12" fill="#F8FAFC" letter-spacing="2">02 // PHOTOGRAPHY</text>
-  <rect x="352" y="20" width="64" height="24" rx="12" fill="#5C7000" fill-opacity=".18" stroke="#D1FF05" stroke-opacity=".6"/>
-  <circle cx="366" cy="32" r="4" fill="#D1FF05" class="pulse"/>
-  <text x="376" y="36" class="m" font-size="11" fill="#D1FF05" letter-spacing="1">LIVE</text>
-  <text x="24" y="84" class="s" font-size="28" font-weight="700" fill="#F1F5F9">PixelBase</text>
-  <text x="24" y="114" class="s" font-size="14" fill="#94A3B8">EXIF analytics for photographers.</text>
-  <text x="24" y="134" class="s" font-size="14" fill="#94A3B8">RAW support. Photos never get uploaded.</text>
-  <rect x="24" y="168" width="56" height="26" rx="13" fill="#10214A" stroke="#1F3466"/><text x="52.0" y="185.5" text-anchor="middle" class="m" font-size="12" fill="#CBD5E1">React</text><rect x="88" y="168" width="92" height="26" rx="13" fill="#10214A" stroke="#1F3466"/><text x="134.0" y="185.5" text-anchor="middle" class="m" font-size="12" fill="#CBD5E1">TypeScript</text><rect x="188" y="168" width="70" height="26" rx="13" fill="#10214A" stroke="#1F3466"/><text x="223.0" y="185.5" text-anchor="middle" class="m" font-size="12" fill="#CBD5E1">Zustand</text><rect x="266" y="168" width="78" height="26" rx="13" fill="#10214A" stroke="#1F3466"/><text x="305.0" y="185.5" text-anchor="middle" class="m" font-size="12" fill="#CBD5E1">Recharts</text>
-  
-  <g transform="translate(383 104)">
-    <circle r="40" fill="none" stroke="#D1FF05" stroke-width="2"/>
-    <g>
-      <polygon points="0,-26 22.5,-13 22.5,13 0,26 -22.5,13 -22.5,-13" fill="none" stroke="#F8FAFC" stroke-width="2"/>
-      <path d="M0 -26 L8 -6 M22.5 -13 L4 0 M22.5 13 L-2 8 M0 26 L-8 6 M-22.5 13 L-4 0 M-22.5 -13 L2 -8" stroke="#F8FAFC" stroke-width="1.5" opacity=".7"/>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
-    </g>
-    <circle r="4" fill="#D1FF05"/>
-  </g>
+  <rect x="0.5" y="0.5" width="439" height="149" rx="12" fill="#0A1631" stroke="#1F3466"/>
+  <text x="24" y="37" class="m" font-size="12" fill="#D1FF05" letter-spacing="1">02</text>
+  <circle cx="404" cy="33" r="3.5" fill="#D1FF05"/><text x="396" y="37" text-anchor="end" class="m" font-size="11" fill="#D1FF05" letter-spacing="1">LIVE</text>
+  <text x="24" y="72" class="s" font-size="24" font-weight="600" fill="#F8FAFC">PixelBase</text>
+  <text x="24" y="97" class="s" font-size="14" fill="#94A3B8">EXIF analytics for photographers.</text>
+  <text x="24" y="126" class="m" font-size="12" fill="#64748B">React · TypeScript · Zustand</text>
 </svg>
