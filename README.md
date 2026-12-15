@@ -1,5 +1,6 @@
 ## About Me
 Just another guy.
+Mostly behind the camera and ocasionally behind the code as well.
 
 ## Skills
 ### Primary
