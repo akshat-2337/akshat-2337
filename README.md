@@ -1,33 +1,5 @@
 ## About Me
-i'm the kind of person who can't use something without wondering how it works, and the fastest way i've found to answer that is to build my own version of it.
-
-b.tech in computer science at MIT Bengaluru (2025–29). most of what i make lives in the browser and keeps your data on your own device; lately i've been pulling python, data and local llms into the mix too. if it works, i want to know why. then i want to build one.
-
-away from the keyboard, i'm usually behind a camera. photography is half the reason a couple of these projects exist.
-
-**open to internships in web development, data or ML.**
-
-## What I've Built
-
-**[pixelbase](https://github.com/akshat-2337/PixelBase)** · [live](https://pixelbase-phi.vercel.app)<br>
-exif analytics for photographers that runs entirely in the browser. parses jpeg, heic and raw formats (including a hand-written canon cr3 parser) in a web worker, and stays smooth on a 5,000-photo import.<br>
-<sub>React · TypeScript · Vite · Zustand · Recharts · Vitest · Playwright</sub>
-
-**[ledgerx](https://github.com/akshat-2337/ledgerx)**<br>
-a personal finance tracker with no login and no backend. transactions live in indexeddb, sync across tabs, and export to csv or excel.<br>
-<sub>React · TypeScript · IndexedDB · exceljs</sub>
-
-**[rag assistant](https://github.com/akshat-2337/rag-assistant)**<br>
-ask questions about your pdfs without anything leaving your machine. answers come only from the retrieved text and cite the file and page they came from.<br>
-<sub>Python · LangChain · ChromaDB · Ollama · HuggingFace embeddings</sub>
-
-**[tsla vs gme](https://github.com/akshat-2337/TSLA-vs-GME-stock-analysis-dashboard)**<br>
-tesla and gamestop, head to head: historical stock prices and revenue pulled, cleaned and plotted side by side.<br>
-<sub>Python · yfinance · pandas · matplotlib</sub>
-
-**[vrm clicks](https://github.com/akshat-2337/vrm.clicks-portfolio)** · [live](https://vrmclicks-portfolio.vercel.app)<br>
-a clean, image-first photography portfolio, deployed on vercel.<br>
-<sub>HTML · CSS · Vercel</sub>
+Just another guy.
 
 ## Skills
 ### Primary
