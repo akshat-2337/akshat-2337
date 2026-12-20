@@ -1,6 +1,5 @@
 ## About Me
-Just another guy.<br>
-Mostly behind the camera and ocasionally behind the code as well.
+Engineering student trying to survive identity crisis.
 
 ## Skills
 ### Primary
