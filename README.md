@@ -1,5 +1,6 @@
 ## About Me
-Engineering student trying to survive identity crisis.
+CSE @ MIT Bengaluru <br>
+Aspiring software/ai engineer
 
 ## Skills
 ### Primary
