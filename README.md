@@ -1,6 +1,6 @@
 ## About Me
 CSE @ MIT Bengaluru <br>
-Aspiring software/ai engineer
+
 
 ## Skills
 ### Primary
