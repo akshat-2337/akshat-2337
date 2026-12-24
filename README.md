@@ -1,6 +1,3 @@
-## About Me
-CSE @ MIT Bengaluru <br>
-
 
 ## Skills
 ### Primary
