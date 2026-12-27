@@ -1,7 +1,2 @@
-
-## Skills
-### Primary
-larping
-
-### Secondary
-more larping
+##cs sophomroe @ mit bengaluru <br>
+### data/ml/applied AI
