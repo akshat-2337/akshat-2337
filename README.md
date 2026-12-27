@@ -5,7 +5,6 @@
 ### Web Developer | Data | AI/ML
 
 [![Email](https://img.shields.io/badge/Email-akshat233700%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:akshat233700@gmail.com)
-[![X](https://img.shields.io/badge/X-brotatochips23-000000?style=flat&logo=x&logoColor=white)](https://x.com/brotatochips23)
 [![GitHub](https://img.shields.io/badge/GitHub-akshat--2337-181717?style=flat&logo=github&logoColor=white)](https://github.com/akshat-2337)
 
 </div>
