@@ -74,5 +74,4 @@ Image-first photography portfolio built with HTML and CSS and deployed on Vercel
 ## Contact
 
 - Email: [akshat233700@gmail.com](mailto:akshat233700@gmail.com)
-- X: [x.com/brotatochips23](https://x.com/brotatochips23)
 - GitHub: [github.com/akshat-2337](https://github.com/akshat-2337)
