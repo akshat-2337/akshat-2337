@@ -55,7 +55,7 @@ I'm focused on developing data-driven applications and building things that make
 
 Browser-only EXIF analytics platform for photographers, built with React 18, TypeScript, Vite, Zustand and Recharts. It reads metadata from **8 image formats** (JPEG, HEIC, TIFF and RAW files including CR2, CR3, NEF, ARW and DNG) in a web worker, with a custom Canon CR3 parser, and stays responsive through a **5,000+ file** stress import. Tested with Vitest and Playwright.
 
-### [LedgerX](https://github.com/akshat-2337/ledgerx)
+### [LedgerX](https://github.com/akshat-2337/ledgerx) · [Live](https://ledgerxfinance.vercel.app/)
 
 Local-first personal finance tracker built with React and TypeScript, with **no login and no backend**. Transactions persist in IndexedDB with multi-tab sync and export to CSV or Excel, with category dashboards, INR/USD support and light/dark themes.
 
