@@ -2,7 +2,7 @@
 
 # Akshat Verma
 
-### Web Developer | Data | AI/ML
+### Web Developer | Data/ML
 
 [![Email](https://img.shields.io/badge/Email-akshat233700%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:akshat233700@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-akshat--2337-181717?style=flat&logo=github&logoColor=white)](https://github.com/akshat-2337)
@@ -13,7 +13,7 @@
 
 I'm a Computer Science Engineering student at MIT Bengaluru (2025–29) who learns by building. If something works, I want to know how, and the quickest way to find out is to make my own version of it.
 
-I'm focused on developing data-driven applications and building things that make a real impact, not just demos that look good in a screenshot. Away from the keyboard I'm usually behind a camera, which is why photography keeps showing up in my projects.
+I'm focused on developing data-driven applications and building things that make a real impact, not just demos that look good in a screenshot.
 
 **Open to internships in web development, data or ML.**
 
